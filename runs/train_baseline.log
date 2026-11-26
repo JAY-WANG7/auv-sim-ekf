@@ -1,0 +1,55 @@
+step=   2171 ret=  -997.5 len=  876 succ=0 t=     3s
+step=   4288 ret=  -862.2 len=  306 succ=0 t=    17s
+step=   6683 ret= -1671.6 len=  903 succ=0 t=    33s
+step=   8647 ret=  -968.0 len=  668 succ=0 t=    46s
+step=  10448 ret=   241.6 len= 1801 succ=0 t=    58s
+step=  12249 ret= -4354.3 len= 1801 succ=0 t=    70s
+step=  14050 ret=   -67.1 len= 1801 succ=0 t=    82s
+step=  17652 ret= -1079.1 len= 1801 succ=0 t=   107s
+step=  19453 ret= -3398.5 len= 1801 succ=0 t=   119s
+[eval] step=  20000 ret= -1079.8 success=0% alpha=0.077
+step=  20001 ret=   261.6 len=  548 succ=0 t=   127s
+step=  23555 ret=  -616.2 len= 1801 succ=0 t=   151s
+step=  25356 ret=  -999.2 len= 1801 succ=0 t=   164s
+step=  27157 ret= -6313.7 len= 1801 succ=0 t=   176s
+step=  28958 ret= -3525.0 len= 1801 succ=0 t=   188s
+step=  30759 ret=  -180.8 len= 1801 succ=0 t=   200s
+step=  32560 ret= -2081.6 len= 1801 succ=0 t=   213s
+step=  34361 ret=  4365.4 len= 1801 succ=0 t=   225s
+step=  36162 ret= -2809.4 len= 1801 succ=0 t=   237s
+step=  39764 ret=   426.8 len= 1801 succ=0 t=   262s
+[eval] step=  40000 ret=  -621.8 success=0% alpha=0.067
+step=  40001 ret=  -798.1 len=  237 succ=0 t=   267s
+step=  43603 ret=   665.9 len= 1801 succ=0 t=   292s
+step=  45404 ret=  -549.1 len= 1801 succ=0 t=   305s
+step=  47205 ret= -5992.5 len= 1801 succ=0 t=   317s
+step=  49006 ret= -3680.8 len= 1801 succ=0 t=   330s
+step=  50807 ret=  1901.0 len= 1801 succ=0 t=   342s
+step=  52608 ret= -1289.4 len= 1801 succ=0 t=   355s
+step=  54409 ret=  4642.0 len= 1801 succ=0 t=   367s
+step=  56210 ret= -2759.7 len= 1801 succ=0 t=   380s
+step=  58401 ret=   581.1 len=  999 succ=0 t=   395s
+[eval] step=  60000 ret= -1905.3 success=0% alpha=0.074
+step=  60001 ret= -4180.4 len= 1600 succ=0 t=   409s
+step=  63603 ret=  1316.5 len= 1801 succ=0 t=   435s
+step=  65404 ret=   797.5 len= 1801 succ=0 t=   447s
+step=  67205 ret= -4763.6 len= 1801 succ=0 t=   460s
+step=  69006 ret= -1867.8 len= 1801 succ=0 t=   472s
+step=  70807 ret=  1619.9 len= 1801 succ=0 t=   485s
+step=  72608 ret=  -923.3 len= 1801 succ=0 t=   497s
+step=  74409 ret=  4567.3 len= 1801 succ=0 t=   509s
+step=  76210 ret= -2490.1 len= 1801 succ=0 t=   521s
+step=  78011 ret=    -5.5 len= 1801 succ=0 t=   533s
+[eval] step=  80000 ret= -1774.7 success=0% alpha=0.066
+step=  80001 ret=  -716.6 len=  189 succ=0 t=   549s
+step=  83603 ret=   558.7 len= 1801 succ=0 t=   573s
+step=  85404 ret=    39.3 len= 1801 succ=0 t=   586s
+step=  87205 ret= -6705.1 len= 1801 succ=0 t=   599s
+step=  89006 ret= -3431.5 len= 1801 succ=0 t=   611s
+step=  90807 ret=   937.0 len= 1801 succ=0 t=   624s
+step=  92608 ret= -1272.9 len= 1801 succ=0 t=   637s
+step=  94409 ret=  3947.5 len= 1801 succ=0 t=   649s
+step=  96210 ret= -3244.4 len= 1801 succ=0 t=   660s
+step=  98011 ret=  -634.0 len= 1801 succ=0 t=   672s
+[eval] step= 100000 ret= -1454.1 success=0% alpha=0.056
+训练结束，产物在 /home/jay-wang/文档/deepseek-harness/default-workspace/auv_thesis/runs/sac_baseline_s0
